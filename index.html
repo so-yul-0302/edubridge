@@ -1,0 +1,37 @@
+<div class="app">
+  <header>📚 사교육 격차 해결</header>
+
+  <div class="card">
+    <h3>로그인</h3>
+    <input id="username" placeholder="닉네임 입력">
+    <button onclick="login()">로그인</button>
+    <p id="welcome"></p>
+    <p>💰 포인트: <span id="points">0</span></p>
+  </div>
+
+  <div class="card">
+    <h3>질문 등록</h3>
+    <input id="question" placeholder="질문을 입력하세요">
+    <button onclick="addQuestion()">등록 (+10P)</button>
+  </div>
+
+  <div class="card">
+    <h3>질문 피드 (SNS 형식)</h3>
+    <ul id="feed"></ul>
+  </div>
+
+  <div class="card">
+    <h3>🏆 랭킹</h3>
+    <p id="ranking">아직 데이터 없음</p>
+  </div>
+</div>
+<script>
+function login() {
+  const name = document.getElementById("username").value;
+  document.getElementById("welcome").innerText = name + "님 환영합니다!";
+}
+
+function addQuestion() {
+  alert("질문이 등록되었습니다!");
+}
+</script>
